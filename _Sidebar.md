@@ -7,4 +7,5 @@
 
 **BDG 活动分享**
 - [BDG开发者倡议](https://github.com/BlockGeekOrg/blockchain-courses/wiki/BDG%E5%BC%80%E5%8F%91%E8%80%85%E5%80%A1%E8%AE%AE)
+
 **公链技术一览**
