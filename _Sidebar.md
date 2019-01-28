@@ -6,5 +6,5 @@
 - [区块链中的密码学（3）：椭圆曲线加密分析](https://github.com/BlockGeekOrg/blockchain-courses/wiki/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%AD%E7%9A%84%E5%AF%86%E7%A0%81%E5%AD%A6%EF%BC%883%EF%BC%89%EF%BC%9A%E6%A4%AD%E5%9C%86%E6%9B%B2%E7%BA%BF%E5%8A%A0%E5%AF%86%E5%88%86%E6%9E%90)
 
 **BDG 活动分享**
-
+- [BDG开发者倡议](https://github.com/BlockGeekOrg/blockchain-courses/wiki/BDG%E5%BC%80%E5%8F%91%E8%80%85%E5%80%A1%E8%AE%AE)
 **公链技术一览**
