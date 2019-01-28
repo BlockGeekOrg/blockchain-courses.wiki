@@ -1,4 +1,4 @@
-# BDG About
+
 
 ### BDG 是什么？
 
